@@ -1,4 +1,4 @@
-#Prolog_Familia_Lab2!
+# Prolog_Familia_Lab2!
 
 ## Relação Avô:
 ![](https://github.com/JesCat16/Prolog_Familia_Lab2/blob/main/Imagens_Teste/Captura%20de%20tela%202025-02-18%20201726.png)
